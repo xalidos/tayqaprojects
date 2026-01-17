@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "products": "Ürünler",
+    "services": "Hizmetler",
+    "features": "Özellikler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Logo ERP",
+    "subtitle": "Azerbaycan'da Resmi Distribütör",
+    "description": "Tayqa Projects - Logo ERP (Türkiye) şirketinin Azerbaycan'daki resmi distribütörü. İşletmenizi dijital dönüşümle geleceğe taşıyoruz.",
+    "cta": "Hemen Başlayın",
+    "learnMore": "Daha Fazla Bilgi"
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "subtitle": "Teknoloji ve İnovasyon Lideri",
+    "description": "Tayqa Projects olarak, Logo ERP çözümlerini Azerbaycan pazarına getirerek işletmelerin dijital dönüşümünde öncü rol oynuyoruz. Müşterilerimize en yüksek kalitede hizmet ve teknolojik çözümler sunuyoruz.",
+    "mission": "Misyonumuz",
+    "missionText": "Azerbaycan şirketlerini dünya standartlarında ERP sistemleri ile donatmak ve rekabet güçlerini artırmak.",
+    "vision": "Vizyonumuz",
+    "visionText": "Bölgenin en güvenilir teknoloji ortağı olmak ve dijital dönüşümde öncü konumda yer almak."
+  },
+  "products": {
+    "title": "Ürünler",
+    "subtitle": "Logo ERP Çözümleri",
+    "logoErp": "Logo ERP",
+    "logoErpDesc": "Tam entegre kurumsal kaynak planlama sistemi",
+    "features": {
+      "accounting": "Finans ve Muhasebe",
+      "inventory": "Stok Yönetimi",
+      "sales": "Satış ve CRM",
+      "production": "Üretim Yönetimi",
+      "hr": "İnsan Kaynakları",
+      "reporting": "Analitik ve Raporlama"
+    }
+  },
+  "services": {
+    "title": "Hizmetler",
+    "subtitle": "Çözümlerimiz",
+    "implementation": "Uygulama ve Entegrasyon",
+    "implementationDesc": "Profesyonel ekibimiz Logo ERP sistemini işletmenize özel olarak yapılandırır ve entegre eder.",
+    "training": "Eğitim ve Destek",
+    "trainingDesc": "Kapsamlı eğitim programları ve 7/24 teknik destek hizmeti.",
+    "consulting": "Danışmanlık",
+    "consultingDesc": "İş süreçlerinin optimizasyonu ve sistem danışmanlığı.",
+    "customization": "Özelleştirme",
+    "customizationDesc": "Özel gereksinimlerinize uygun modül ve fonksiyon geliştirme."
+  },
+  "features": {
+    "title": "Özellikler",
+    "subtitle": "Neden Logo ERP?",
+    "cloudBased": "Bulut Tabanlı",
+    "cloudBasedDesc": "Her yerden güvenli erişim ve gerçek zamanlı veri senkronizasyonu",
+    "scalable": "Ölçeklenebilir",
+    "scalableDesc": "Küçük işletmelerden büyük kurumlara uyarlanabilir yapı",
+    "secure": "Güvenli",
+    "secureDesc": "Banka düzeyinde şifreleme ve veri güvenliği",
+    "integrated": "Entegre",
+    "integratedDesc": "Tüm iş süreçlerinin tek platformda birleşmesi",
+    "mobile": "Mobil Uyumlu",
+    "mobileDesc": "iOS ve Android platformlarında tam işlevsellik",
+    "analytics": "Güçlü Analitik",
+    "analyticsDesc": "Gerçek zamanlı raporlar ve karar alma araçları"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Bizimle İletişime Geçin",
+    "name": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "company": "Şirket",
+    "message": "Mesaj",
+    "send": "Gönder",
+    "info": "İletişim Bilgileri",
+    "address": "Adres",
+    "addressText": "Bakü, Azerbaycan",
+    "followUs": "Bizi Takip Edin"
+  },
+  "footer": {
+    "company": "Tayqa Projects",
+    "tagline": "Azerbaycan'da Resmi Logo ERP Distribütörü",
+    "rights": "Tüm hakları saklıdır",
+    "quickLinks": "Hızlı Bağlantılar",
+    "social": "Sosyal Medya"
+  },
+  "cta": {
+    "title": "İşletmenizi Bir Sonraki Seviyeye Taşıyın",
+    "subtitle": "Logo ERP ile dijital dönüşümünüze bugün başlayın",
+    "button": "Ücretsiz Danışmanlık"
+  }
+}

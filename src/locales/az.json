@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Ana Səhifə",
+    "about": "Haqqımızda",
+    "products": "Məhsullar",
+    "services": "Xidmətlər",
+    "features": "Xüsusiyyətlər",
+    "contact": "Əlaqə"
+  },
+  "hero": {
+    "title": "Logo ERP",
+    "subtitle": "Azərbaycanda Rəsmi Distribyutor",
+    "description": "Tayqa Projects - Logo ERP (Türkiyə) şirkətinin Azərbaycanda rəsmi distribyutoru. Biznesinizi rəqəmsal transformasiya ilə gələcəyə daşıyırıq.",
+    "cta": "İndi Başlayın",
+    "learnMore": "Ətraflı Məlumat"
+  },
+  "about": {
+    "title": "Haqqımızda",
+    "subtitle": "Texnologiya və İnnovasiya Lideri",
+    "description": "Tayqa Projects olaraq, Logo ERP həllərini Azərbaycan bazarına gətirərək bizneslərin rəqəmsal transformasiyasında aparıcı rol oynayırıq. Müştərilərimizə ən yüksək keyfiyyətli xidmət və texnoloji həllər təqdim edirik.",
+    "mission": "Missiyamız",
+    "missionText": "Azərbaycan şirkətlərini dünya standartlarında ERP sistemləri ilə təmin etmək və onların rəqabət qabiliyyətini artırmaq.",
+    "vision": "Vizyonumuz",
+    "visionText": "Regionun ən etibarlı texnoloji tərəfdaşı olmaq və rəqəmsal transformasiyada öncül mövqe tutmaq."
+  },
+  "products": {
+    "title": "Məhsullar",
+    "subtitle": "Logo ERP Həlləri",
+    "logoErp": "Logo ERP",
+    "logoErpDesc": "Tam inteqrasiya olunmuş müəssisə resurs planlaşdırma sistemi",
+    "features": {
+      "accounting": "Maliyyə və Mühasibat",
+      "inventory": "Anbar İdarəetməsi",
+      "sales": "Satış və CRM",
+      "production": "İstehsal İdarəetməsi",
+      "hr": "İnsan Resursları",
+      "reporting": "Analitika və Hesabat"
+    }
+  },
+  "services": {
+    "title": "Xidmətlər",
+    "subtitle": "Bizim Həllərimiz",
+    "implementation": "Tətbiq və İnteqrasiya",
+    "implementationDesc": "Peşəkar komandamız Logo ERP sistemini sizin biznesinizə uyğunlaşdırır və inteqrasiya edir.",
+    "training": "Təlim və Dəstək",
+    "trainingDesc": "Ətraflı təlim proqramları və 24/7 texniki dəstək xidməti.",
+    "consulting": "Konsaltinq",
+    "consultingDesc": "Biznes proseslərinin optimallaşdırılması və sistem məsləhətləri.",
+    "customization": "Fərdiləşdirmə",
+    "customizationDesc": "Sizin xüsusi tələblərinizə uyğun modul və funksionallıq hazırlanması."
+  },
+  "features": {
+    "title": "Xüsusiyyətlər",
+    "subtitle": "Niyə Logo ERP?",
+    "cloudBased": "Bulud Əsaslı",
+    "cloudBasedDesc": "Hər yerdən təhlükəsiz giriş və real vaxt məlumat sinxronizasiyası",
+    "scalable": "Miqyaslana bilən",
+    "scalableDesc": "Kiçik bizneslərdən böyük müəssisələrə qədər uyğunlaşan struktur",
+    "secure": "Təhlükəsiz",
+    "secureDesc": "Bank səviyyəsində şifrələmə və məlumat təhlükəsizliyi",
+    "integrated": "İnteqrasiya olunmuş",
+    "integratedDesc": "Bütün biznes proseslərinin vahid platformada birləşməsi",
+    "mobile": "Mobil Uyğun",
+    "mobileDesc": "iOS və Android platformalarında tam funksionallıq",
+    "analytics": "Güclü Analitika",
+    "analyticsDesc": "Real vaxt hesabatlar və qərar qəbuletmə alətləri"
+  },
+  "contact": {
+    "title": "Əlaqə",
+    "subtitle": "Bizimlə Əlaqə Saxlayın",
+    "name": "Ad Soyad",
+    "email": "E-poçt",
+    "phone": "Telefon",
+    "company": "Şirkət",
+    "message": "Mesaj",
+    "send": "Göndər",
+    "info": "Əlaqə Məlumatları",
+    "address": "Ünvan",
+    "addressText": "Bakı, Azərbaycan",
+    "followUs": "Bizi İzləyin"
+  },
+  "footer": {
+    "company": "Tayqa Projects",
+    "tagline": "Logo ERP Azərbaycanda Rəsmi Distribyutor",
+    "rights": "Bütün hüquqlar qorunur",
+    "quickLinks": "Sürətli Keçidlər",
+    "social": "Sosial Media"
+  },
+  "cta": {
+    "title": "Biznesinizi Növbəti Səviyyəyə Aparın",
+    "subtitle": "Logo ERP ilə rəqəmsal transformasiyanıza bu gün başlayın",
+    "button": "Pulsuz Konsultasiya"
+  }
+}

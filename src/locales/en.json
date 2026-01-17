@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "services": "Services",
+    "features": "Features",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Logo ERP",
+    "subtitle": "Official Distributor in Azerbaijan",
+    "description": "Tayqa Projects - Official distributor of Logo ERP (Turkey) in Azerbaijan. Transforming businesses through digital innovation.",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Technology and Innovation Leader",
+    "description": "As Tayqa Projects, we play a leading role in the digital transformation of businesses by bringing Logo ERP solutions to the Azerbaijani market. We provide our customers with the highest quality service and technological solutions.",
+    "mission": "Our Mission",
+    "missionText": "To provide Azerbaijani companies with world-class ERP systems and enhance their competitiveness.",
+    "vision": "Our Vision",
+    "visionText": "To be the most trusted technology partner in the region and lead digital transformation."
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Logo ERP Solutions",
+    "logoErp": "Logo ERP",
+    "logoErpDesc": "Fully integrated enterprise resource planning system",
+    "features": {
+      "accounting": "Finance & Accounting",
+      "inventory": "Inventory Management",
+      "sales": "Sales & CRM",
+      "production": "Production Management",
+      "hr": "Human Resources",
+      "reporting": "Analytics & Reporting"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Our Solutions",
+    "implementation": "Implementation & Integration",
+    "implementationDesc": "Our professional team customizes and integrates Logo ERP system to your business.",
+    "training": "Training & Support",
+    "trainingDesc": "Comprehensive training programs and 24/7 technical support service.",
+    "consulting": "Consulting",
+    "consultingDesc": "Business process optimization and system consultancy.",
+    "customization": "Customization",
+    "customizationDesc": "Development of modules and functionality tailored to your specific requirements."
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Why Logo ERP?",
+    "cloudBased": "Cloud Based",
+    "cloudBasedDesc": "Secure access from anywhere and real-time data synchronization",
+    "scalable": "Scalable",
+    "scalableDesc": "Adaptable structure from small businesses to large enterprises",
+    "secure": "Secure",
+    "secureDesc": "Bank-level encryption and data security",
+    "integrated": "Integrated",
+    "integratedDesc": "All business processes combined on a single platform",
+    "mobile": "Mobile Compatible",
+    "mobileDesc": "Full functionality on iOS and Android platforms",
+    "analytics": "Powerful Analytics",
+    "analyticsDesc": "Real-time reports and decision-making tools"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "message": "Message",
+    "send": "Send",
+    "info": "Contact Information",
+    "address": "Address",
+    "addressText": "Baku, Azerbaijan",
+    "followUs": "Follow Us"
+  },
+  "footer": {
+    "company": "Tayqa Projects",
+    "tagline": "Official Logo ERP Distributor in Azerbaijan",
+    "rights": "All rights reserved",
+    "quickLinks": "Quick Links",
+    "social": "Social Media"
+  },
+  "cta": {
+    "title": "Take Your Business to the Next Level",
+    "subtitle": "Start your digital transformation with Logo ERP today",
+    "button": "Free Consultation"
+  }
+}
